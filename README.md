@@ -20,7 +20,7 @@ I build cloud platforms the way hospital labs run: governed, audited, and design
 
 ## Credentials
 
-M.S. Cloud Computing Systems, University of Maryland Global Campus (4.0, President's List) · Certificate in Cloud Computing and Networking, UMGC · AWS Cloud Institute, Cloud Application Developer · AWS Solutions Architect Associate · AWS Developer Associate · HashiCorp Terraform Associate
+M.S. Cloud Computing Systems, University of Maryland Global Campus (4.0, President's List) · Graduate Certificate, Cloud Computing and Networking, UMGC · AWS Cloud Institute, Cloud Application Developer · AWS Solutions Architect Associate · AWS Developer Associate · HashiCorp Terraform Associate
 
 ## More
 
